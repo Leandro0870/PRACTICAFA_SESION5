@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\PRACTICA_S5\\PRACTICACALIFICADA_S5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A7E9E5-C004-41A1-BA5D-23F0370C0A93}|PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.pyproj|C:\\Users\\User\\Desktop\\PRACTICA_S5\\PRACTICACALIFICADA_S5\\PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D5A7E9E5-C004-41A1-BA5D-23F0370C0A93}|PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.pyproj|solutionrelative:PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6682ED7F-BA2B-455B-A738-250D5C546173}|PRACTICA_S5C#\\PRACTICA_S5CSHARP.csproj|C:\\Users\\User\\Desktop\\PRACTICA_S5\\PRACTICACALIFICADA_S5\\practica_s5c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6682ED7F-BA2B-455B-A738-250D5C546173}|PRACTICA_S5C#\\PRACTICA_S5CSHARP.csproj|solutionrelative:practica_s5c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PRACTICA_S5PYTHON.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\PRACTICA_S5\\PRACTICACALIFICADA_S5\\PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.py",
+              "RelativeDocumentMoniker": "PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\PRACTICA_S5\\PRACTICACALIFICADA_S5\\PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.py",
+              "RelativeToolTip": "PRACTICA_S5PYTHON\\PRACTICA_S5PYTHON.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAARAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-09-17T22:39:30.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\PRACTICA_S5\\PRACTICACALIFICADA_S5\\PRACTICA_S5C#\\Program.cs",
+              "RelativeDocumentMoniker": "PRACTICA_S5C#\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\PRACTICA_S5\\PRACTICACALIFICADA_S5\\PRACTICA_S5C#\\Program.cs",
+              "RelativeToolTip": "PRACTICA_S5C#\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:56:59.302Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

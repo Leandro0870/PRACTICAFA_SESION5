@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PRACTICA_S5PYTHON", "PRACTICA_S5PYTHON\PRACTICA_S5PYTHON.pyproj", "{D5A7E9E5-C004-41A1-BA5D-23F0370C0A93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PRACTICA_S5CSHARP", "PRACTICA_S5C#\PRACTICA_S5CSHARP.csproj", "{6682ED7F-BA2B-455B-A738-250D5C546173}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5A7E9E5-C004-41A1-BA5D-23F0370C0A93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5A7E9E5-C004-41A1-BA5D-23F0370C0A93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6682ED7F-BA2B-455B-A738-250D5C546173}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6682ED7F-BA2B-455B-A738-250D5C546173}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6682ED7F-BA2B-455B-A738-250D5C546173}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6682ED7F-BA2B-455B-A738-250D5C546173}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {73246D33-77C2-4B38-8197-B6DDE584A0BD}
+	EndGlobalSection
+EndGlobal
